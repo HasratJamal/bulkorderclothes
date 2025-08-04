@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bulk Clothes Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bulk Clothes Order Portal</h1>
+  </header>
+
+  <div class="container">
+    <h2>Place Your Bulk Order</h2>
+    <form id="orderForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+      <input type="text" id="company" placeholder="Company Name (if any)" />
+      <select id="item" required>
+        <option value="">Select Clothing Type</option>
+        <option>Sharees</option>
+        <option>Suits</option>
+        <option>Patiyala Suits</option>
+        <option>Nayera Suits</option>
+      </select>
+      <input type="number" id="quantity" placeholder="Quantity (min 50)" required min="50" />
+      <textarea id="message" rows="4" placeholder="Additional Requirements (Size, Color, etc.)"></textarea>
+      <button type="submit">Submit Order</button>
+    </form>
+    <p id="confirmation" class="confirmation"></p>
+  </div>
+
+  <footer>
+    &copy; MyKapda.com.pvt.ltd | Contact: mykapda.com@gmail.com
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
